@@ -1,0 +1,35 @@
+{
+  "red": {
+    "n_baris": 1359,
+    "linkage": "ward",
+    "k": 2,
+    "silhouette": 0.206,
+    "davies_bouldin": 1.795,
+    "calinski_harabasz": 216.9,
+    "ukuran_cluster": [
+      1098,
+      261
+    ],
+    "dua_fitur_terpenting": [
+      "alcohol",
+      "sulphates"
+    ]
+  },
+  "white": {
+    "n_baris": 3961,
+    "linkage": "ward",
+    "k": 3,
+    "silhouette": 0.185,
+    "davies_bouldin": 1.59,
+    "calinski_harabasz": 590.2,
+    "ukuran_cluster": [
+      2505,
+      1381,
+      75
+    ],
+    "dua_fitur_terpenting": [
+      "alcohol",
+      "free sulfur dioxide"
+    ]
+  }
+}
