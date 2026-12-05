@@ -1,0 +1,10 @@
+--index-url https://download.pytorch.org/whl/cu132
+--extra-index-url https://pypi.org/simple
+
+# PyTorch stack (released 2026-10-28; torchvision 0.29.2 supports torch >= 2.14)
+torch==2.15.0
+torchvision==0.29.2
+
+# Numerics / plotting (pins match the repo-root requirements.txt)
+numpy==2.5.4
+matplotlib==3.11.2
